@@ -1,2 +1,2 @@
 # os-user
-Navegando pelo GitHub
+Navegando pelo GitHub e vendo um pouco o C.
