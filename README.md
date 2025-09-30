@@ -1,2 +1,2 @@
 # os-user
-Aprendendo a usar o git
+Navegando pelo GitHub
